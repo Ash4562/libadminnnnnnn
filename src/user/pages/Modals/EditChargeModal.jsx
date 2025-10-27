@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { useEditChargesMutation } from "../../../redux/api/Chargeapi";
+import { useEditChargesMutation } from "../../../Redux/Api/Chargeapi";
 // import { useEditChargesMutation } from "../../../redux/apiSlice"; 
 
 const EditChargeModal = ({ isOpen, onClose, charge }) => {

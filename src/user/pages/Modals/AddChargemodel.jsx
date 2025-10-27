@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { useAddChargesMutation, useGetChargesQuery } from "../../../redux/api/Chargeapi";
+import { useAddChargesMutation, useGetChargesQuery } from "../../../Redux/Api/Chargeapi";
 
 const AddChargeModal = ({ isOpen, onClose, onChargeAdded }) => {
   const [selectedType, setSelectedType] = useState("");
